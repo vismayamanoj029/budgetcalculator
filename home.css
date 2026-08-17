@@ -1,0 +1,304 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("https://media.istockphoto.com/id/507158351/photo/calculator-and-pen.jpg?s=612x612&w=0&k=20&c=DY1qYuZl3-VEEUiRlyHTmRwvnbrwMdV_WKev7xmKddk=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* Main container */
+
+.container {
+    width: 720px;
+    max-width: 95%;
+    margin: auto;
+    background: #f1f4f1;
+    min-height: 100vh;
+    padding: 15px 35px;
+}
+
+
+/* Header */
+
+header {
+    position: relative;
+    text-align: center;
+}
+
+.user {
+    text-align: left;
+    color: #040422;
+    font-weight: bold;
+}
+
+header h1 {
+    margin-top: 10px;
+    padding-bottom: 10px;
+
+    border-bottom: 2px solid #6ab6a1;
+
+    color: #000099;
+    font-size: 30px;
+}
+
+header h1 span {
+    color: rgb(18, 115, 142);
+}
+
+
+/* Logout */
+
+.logout {
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    background: white;
+    color: rgb(41, 72, 172);
+
+    border: 1px solid rgb(12, 11, 58);
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background: rgb(59, 58, 140);
+    color: white;
+}
+
+
+/* Summary */
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+
+    margin: 14px 30px;
+}
+
+.summary-box {
+    width: 110px;
+    padding: 10px;
+
+    text-align: center;
+
+    border-radius: 4px;
+}
+
+.summary-box h3 {
+    font-size: 15px;
+}
+
+.summary-box p {
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+.income-box {
+    background: #9fbad1;
+}
+
+.expense-box {
+    background: #d0d3d4;
+}
+
+
+/* Forms */
+
+.forms {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 55px;
+
+    margin-top: 5px;
+}
+
+.form-box {
+    width: 50%;
+    text-align: center;
+}
+
+.form-box h2 {
+    color: #3d5a8f;
+    font-size: 17px;
+    padding-bottom: 7px;
+    border-bottom: 2px solid #7470a7;
+    margin-bottom: 10px;
+}
+
+
+/* Inputs */
+
+.form-box input {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid #68849a;
+    border-radius: 3px;
+    outline: none;
+}
+
+.form-box input:focus {
+    border-color: #1689e8;
+}
+
+
+/* Buttons */
+
+.form-box button {
+    width: 100%;
+    padding: 6px;
+    border: none;
+    color: rgb(254, 254, 254);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.income-btn {
+    background: #16528b;
+}
+
+.expense-btn {
+    background: #60696a;
+}
+
+.form-box button:hover {
+    opacity: 0.8;
+}
+
+
+/* Clear */
+
+.clear-btn {
+    display: block;
+    margin: 17px auto 40px;
+    padding: 5px 10px;
+    background: hsl(213, 35%, 44%);
+    color: rgb(247, 247, 248);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/* Details */
+
+.details h2 {
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #536291;
+    margin-bottom: 10px;
+}
+
+
+/* Tables */
+
+.tables {
+    display: flex;
+    gap: 15px;
+}
+
+.table-box {
+    width: 50%;
+}
+
+.table-box h3 {
+    color: #1c3d6f;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10px;
+    background: white;
+}
+
+th {
+    background: #677c97;
+    color: white;
+    padding: 6px;
+    text-align: left;
+    /* border-bottom: 2px solid rgb(27, 25, 42)((221, 192, 255)(226, 192, 255); */
+}
+
+td {
+    padding: 6px;
+    border-bottom: 1px solid rgb(62, 57, 121);
+}
+
+
+/* Chart */
+
+.chart-section {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.chart-section h2 {
+    font-size: 18px;
+
+    margin-bottom: 5px;
+}
+
+.chart-section button {
+    width: 175px;
+    padding: 6px;
+    background: #0c3363;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.chart-container {
+    width: 250px;
+    margin: 10px auto 0;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .forms {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+
+    .tables {
+        flex-direction: column;
+    }
+
+    .table-box {
+        width: 100%;
+    }
+
+    .summary {
+        margin: 15px 0;
+    }
+}

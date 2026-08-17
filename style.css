@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+/* body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eaf3ff;
+} */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("https://media.istockphoto.com/id/507158351/photo/calculator-and-pen.jpg?s=612x612&w=0&k=20&c=DY1qYuZl3-VEEUiRlyHTmRwvnbrwMdV_WKev7xmKddk=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Login & Register */
+
+.card {
+    width: 400px;
+    margin: 80px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card h1 {
+    color: #1769e0;
+}
+
+.card h2 {
+    margin-bottom: 25px;
+}
+
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #1769e0;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d4fa8;
+}
+
+
+.card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+.card a {
+    color: #1769e0;
+    text-decoration: none;
+}
+
+
+/* Navbar */
+
+nav {
+    height: 65px;
+    background: #1769e0;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 40px;
+}
+
+nav button {
+    background: white;
+    color: #1769e0;
+}
+
+
+/* Budget Page */
+
+.budget-container {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* .register-container {
+    width: 400px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.85);
+   background:  rgba(255, 255, 255, 0.70);
+   background: (255, 255, 255, 0.50);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+} */
+
+/* .register-container {
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(5px);
+} */
+
+.budget-container h1 {
+    text-align: center;
+    color: #1769e0;
+}
+
+.budget-container button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* Result */
+
+.result {
+
+    margin-top: 25px;
+    padding: 20px;
+    background: #eaf3ff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result h3 {
+    margin-bottom: 5px;
+}
+
+.result p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1769e0;
+}

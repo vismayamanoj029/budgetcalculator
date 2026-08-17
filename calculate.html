@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Budget Calculator</title>
+
+    <link rel="stylesheet" href="home.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+
+            <div class="user">
+                👤 Welcome <span id="username"></span>
+            </div>
+
+            <button class="logout" onclick="logout()">Logout ⏻</button>
+
+            <h1>
+                <span>Smart</span> Wallet
+            </h1>
+
+        </header>
+
+
+        <!-- Balance section -->
+        <section class="summary">
+
+            <div class="summary-box income-box">
+                <h3>Total Balance</h3>
+                <p>₹ <span id="balance">0</span>/-</p>
+            </div>
+
+            <div class="summary-box expense-box">
+                <h3>Total Expense</h3>
+                <p>₹ <span id="expense">0</span>/-</p>
+            </div>
+
+        </section>
+
+
+        <!-- Income and Expense -->
+        <section class="forms">
+
+            <!-- Income -->
+            <div class="form-box">
+
+                <h2>Add Income</h2>
+
+                <input
+                    type="text" id="incomeType" placeholder="Enter Income Type">
+
+                <input
+                    type="number"  id="incomeAmount"  placeholder="Enter Amount">
+
+                <button class="income-btn" onclick="addIncome()">
+                    Add Income
+                </button>
+
+            </div>
+
+
+            <!-- Expense -->
+            <div class="form-box">
+
+                <h2>Add Expense</h2>
+
+                <input
+                    type="text"
+                    id="expenseType"
+                    placeholder="Enter Expense Type"
+                >
+
+                <input
+                    type="number"
+                    id="expenseAmount"
+                    placeholder="Enter Amount"
+                >
+
+                <button class="expense-btn" onclick="addExpense()">
+                    Add Expense
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Clear button -->
+        <button class="clear-btn" onclick="clearAll()">
+            Clear All 🗑
+        </button>
+
+
+        <!-- Tables -->
+        <section class="details">
+
+            <h2>Income and Expense Details</h2>
+
+            <div class="tables">
+
+                <!-- Income table -->
+                <div class="table-box">
+
+                    <h3>Income</h3>
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Balance</th>
+                                <th>Date & Time</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="incomeTable">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- Expense table -->
+                <div class="table-box">
+
+                    <h3>Expense</h3>
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Balance</th>
+                                <th>Date & Time</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="expenseTable">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Pie Chart -->
+        <section class="chart-section">
+
+            <h2>Expense Pie-Chart</h2>
+
+            <button onclick="showChart()">
+                Show Pie-Chart
+            </button>
+
+            <div class="chart-container">
+                <canvas id="expenseChart"></canvas>
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
